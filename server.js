@@ -45,12 +45,17 @@ app.get('/', (req, res)=>{
     })
 })
 
-app.get('/about', (req,res) => {
 
-    res.render('about.hbs', {
-        pageTitle: 'About page',
-    })
-})
+app.get('/', (req, res) => {
+  res.send('Hello from Heroku!');
+});
+
+// app.get('/about', (req,res) => {
+
+//     res.render('about.hbs', {
+//         pageTitle: 'About page',
+//     })
+// })
 
 app.get('/bad', (req,res) => {
     res.send({
